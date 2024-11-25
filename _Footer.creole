@@ -1,0 +1,60 @@
+12. Creación de Empleo:  El empleo se crea exitosamente con cada uno de sus atributos (El testeo funciono).
+----
+13. Vacantes: Las vacantes solo deben aceptar números ( el testeo fallo dado que acepta letras también).
+----
+14. Eliminación de Empleo: Se elimina el empleo exitosamente para que nadie pueda postular (Se testeo correctamente).
+----
+15. Modificar Empleo: Se modifica cada atributo del empleo, ya sea vacantes, pago, etc. (se testeo correctamente). 
+----
+16. Postulación de Empleo: El usuario puede postular al empleo (El testeo fallo dado que solo envía un mensaje, pero no pasa nada mas). 
+----
+17. Imágenes: Se pueden insertar imágenes para la empresa (Se testeo correctamente). 
+----
+Validaciones por Realizar/Testear
+----
+1. Validaciones de Registro
+Confirmación de Email: Enviar un email de confirmación tras el registro. Validar que el enlace de confirmación funcione y el usuario pueda activar su cuenta.
+Verificación de Cuenta Duplicada: Comprobar que un correo electrónico o RUT no se pueda registrar más de una vez.
+Política de Contraseña Segura: Validar que la contraseña incluya letras mayúsculas, minúsculas, números y al menos un carácter especial para mejorar la seguridad.
+Nombre Completo: Verificar que el nombre completo no contenga números o caracteres especiales, y limitar la longitud máxima.
+Captcha o verificación anti-bot: Verificar que haya una protección contra bots en el formulario de registro.
+----
+2. Validaciones de Edición de Perfil de Usuario
+Restricciones de RUT y Correo Electrónico: Asegurarse de que el usuario no pueda editar su RUT o correo electrónico si estos son campos únicos.
+Actualización de Contraseña: Verificar que el usuario tenga que ingresar su contraseña actual antes de permitir una actualización de la misma.
+Validación de Imagen de Perfil: Si se permite subir una foto, limitar el tamaño, el tipo de archivo (por ejemplo, solo JPG o PNG) y dimensiones máximas de la imagen.
+Validación de Número de Contacto: Verificar que la edición del número de contacto siga las mismas reglas que en el registro inicial.
+----
+3. Validaciones de Búsqueda de Usuarios o Empresas
+Campo de Búsqueda Vacio: Asegurarse de que si el campo de búsqueda está vacío, se muestre un mensaje o se desactive el botón de búsqueda.
+Filtros de Búsqueda: Validar que los filtros (por ejemplo, por ubicación o especialidad) funcionen correctamente y muestren resultados relevantes.
+Paginación y Carga de Resultados: Asegurarse de que la paginación funcione correctamente y que los resultados se muestren de forma continua si hay carga dinámica.
+----
+4. Validaciones de Mensajería Interna
+Límite de Longitud de Mensajes: Establecer y validar un límite en la cantidad de caracteres que se pueden enviar en un mensaje.
+Control de Archivos Adjuntos: Si se permiten archivos adjuntos, verificar que sólo se admitan formatos seguros y establecer un límite de tamaño para evitar sobrecarga del sistema.
+Anti-Spam: Implementar validaciones para evitar que el mismo mensaje sea enviado repetidamente en un corto período de tiempo (limitación de spam).
+----
+5. Validaciones en las Operaciones CRUD de Usuarios
+Roles de Usuario: Validar que solo los usuarios con permisos específicos (como administradores) puedan eliminar, editar o crear otros usuarios.
+Inhabilitación de Cuentas: Implementar y probar un sistema para inhabilitar cuentas en lugar de eliminarlas, permitiendo reactivarlas en caso necesario.
+Registro de Cambios (Logs): Validar que cada cambio en el perfil de usuario (actualización de datos, eliminación) sea registrado en un historial para fines de auditoría.
+----
+6. Validaciones de Seguridad
+Protección contra Inyección de SQL y XSS: Probar los formularios y campos de entrada contra ataques de inyección de código.
+Expiración de Sesión: Asegurar que la sesión de usuario expire después de un período de inactividad y redirija a la página de inicio de sesión.
+Bloqueo de Cuenta por Intentos Fallidos: Implementar un sistema de bloqueo temporal después de varios intentos fallidos de inicio de sesión.
+Autorización y Autenticación: Verificar que los usuarios solo puedan acceder a las funciones y datos que corresponden a su rol o permisos en el sistema.
+----
+7. Notificaciones y Alertas
+Alertas Personalizadas: Validar que los usuarios puedan personalizar las alertas (por ejemplo, recibir notificaciones para nuevas oportunidades laborales).
+Notificaciones Push y Email: Verificar que se envíen notificaciones y correos electrónicos cuando ocurran eventos importantes (como nuevos mensajes, oportunidades relevantes, o actualizaciones de perfil).
+Desactivar Notificaciones: Asegurarse de que el usuario pueda activar o desactivar notificaciones según su preferencia.
+----
+8. Validaciones en el Manejo de Datos con Firebase
+Consistencia de Datos: Asegurar que todos los datos ingresados o modificados en la aplicación se reflejen correctamente en Firebase y viceversa.
+Sincronización en Tiempo Real: Validar que cualquier cambio realizado en el perfil de usuario o en la base de datos de Firebase se refleje en tiempo real en la aplicación.
+Backups y Recuperación de Datos: Probar que la aplicación tenga un sistema de recuperación de datos y validar que los datos puedan restaurarse de manera efectiva en caso de pérdida de datos.
+
+
+
